@@ -44,6 +44,7 @@ $ git submodule update
 ```bash
 npm run components-publish
 ```
+> 此命令会自动同步 `scaffold/package.json` 的 `version` 和 `dependences` 到 `/config/components/package.json` 中，保证脚手架与组件包版本和依赖一致
 
 #### 5. 再发脚手架
 
