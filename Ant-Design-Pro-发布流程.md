@@ -46,7 +46,16 @@ npm run components-publish
 ```
 > 此命令会自动同步 `scaffold/package.json` 的 `version` 和 `dependences` 到 `/config/components/package.json` 中，保证脚手架与组件包版本和依赖一致
 
-#### 5. 再发脚手架
+#### 5. 然后记得打 tag
+
+在 scaffold 目录下：
+
+```bash
+git tag [version]
+git push origin [version]
+```
+
+#### 6. 再发脚手架
 
 在 scaffold 目录运行：
 
@@ -54,7 +63,7 @@ npm run components-publish
 npm run site
 ```
 
-#### 6. 最后发 site 站点
+#### 7. 最后发 site 站点
 
 项目 site 根目录运行
 
