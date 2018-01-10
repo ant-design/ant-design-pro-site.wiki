@@ -31,7 +31,7 @@ $ git submodule update
   - 尽量给出原始的 issue 或 PR 链接，社区提交的 PR 改动加上提交者的链接。
   - 底层模块升级中间版本要给出变动说明。
   - 可以学习下 [blueprint](https://github.com/palantir/blueprint/releases) 的 changelog 写法，添加必要的截图帮助说清楚新功能， emoji 让文档更生动。
-  - 在 package.json 里修改 version 为此次发布的版本号，按照语义化版本进行升级，bugfix 升级小版本（patch），新功能添加升级中间的版本号（minor）。
+  - 在 package.json(scaffold 中的版本) 里修改 version 为此次发布的版本号，按照语义化版本进行升级，bugfix 升级小版本（patch），新功能添加升级中间的版本号（minor）。
 
 #### 3. 跑通 `lint`（分别是 site 和 scaffold）
 
