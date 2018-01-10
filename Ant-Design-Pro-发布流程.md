@@ -23,7 +23,7 @@ $ git submodule update
 
 #### 2. 编辑 docs/changelog.md（站点、脚手架、组件的变更都在这里）
 
-- docs/history.md 添加发布日志，可以用 [compare](https://github.com/ant-design/ant-design-pro/compare/0.1.10...master) 功能找到当前和之前版本的区别（站点变动同上），将有价值的改动如实反馈给用户
+- docs/changelog.md 添加发布日志，可以用 [compare](https://github.com/ant-design/ant-design-pro/compare/0.1.10...master) 功能找到当前和之前版本的区别（站点变动同上），将有价值的改动如实反馈给用户
   - 将脚手架变更与组件变更需要分开。
   - 对用户使用上无感知的改动建议（文档修补、微小的样式优化、代码风格重构等等）不要提及，保持 changelog 的内容有效性。
   - 用面向开发者的角度和叙述方式撰写，不描述修复细节，描述问题和对开发者的影响。
