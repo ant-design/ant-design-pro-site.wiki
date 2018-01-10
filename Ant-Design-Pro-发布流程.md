@@ -73,7 +73,7 @@ npm run site
 
 ## Github Tag
 
-进入 Pro site 的 [Github release](https://github.com/ant-design/ant-design-pro/releases)。如果之前已发布了相关 tag，则进入这个 tag 点击编辑。
+进入 Pro 的 [Github release](https://github.com/ant-design/ant-design-pro/releases)。如果之前已发布了相关 tag，则进入这个 tag 点击编辑。
 标题填写发布的版本号，填写 CHANGELOG 的内容。最后点击左下角绿色的 Publish release 按钮发布。
 
 
