@@ -21,7 +21,7 @@ $ git submodule update
 
 > 如果有必要（比如 submodule 拉取报错），可以单独切换到 `scaffold` 目录中单独拉去 `ant-design-pro` 代码。
 
-#### 2. 编辑 docs/history.md（站点、脚手架、组件的变更都在这里）
+#### 2. 编辑 docs/changelog.md（站点、脚手架、组件的变更都在这里）
 
 - docs/history.md 添加发布日志，可以用 [compare](https://github.com/ant-design/ant-design-pro/compare/0.1.10...master) 功能找到当前和之前版本的区别（站点变动同上），将有价值的改动如实反馈给用户
   - 将脚手架变更与组件变更需要分开。
